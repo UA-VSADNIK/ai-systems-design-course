@@ -36,6 +36,7 @@
 | Authorized human reviewer | Уповноважений рецензент |
 | Authorized writer | Уповноважений засіб запису |
 | Autoregressive language model | Авторегресійна мовна модель |
+| Backup | Резервна копія |
 | Benchmark | Бенчмарк |
 | Binary source-support screening | Бінарний скринінг підкріплення джерелом |
 | Boundary rule | Правило межі |
@@ -75,6 +76,8 @@
 | Criterion | Критерій |
 | Data leakage | Витік даних |
 | Data quality | Якість даних |
+| Data restoration | Відновлення даних |
+| Deployment | Розгортання |
 | Design pattern | Патерн проєктування |
 | Deterministic invariant gate | Шлюз детермінованих інваріантів |
 | Development case | Випадок для розроблення |
@@ -102,6 +105,7 @@
 | Experiment baseline | Базова конфігурація експерименту |
 | Fallback | Запасний шлях |
 | Fallback portability | Портативність запасного шляху |
+| Feedback loop | Контур зворотного зв’язку |
 | Fine-tuning | Донавчання |
 | Fitness functions | Функції придатності |
 | Fork | Форк |
@@ -273,6 +277,7 @@
 | Unsupported generation | Непідкріплене генерування |
 | Use case | Сценарій використання |
 | Usefulness threshold | Поріг корисності |
+| User feedback | Зворотний зв’язок від користувача |
 | Vector index | Векторний індекс |
 | Vector-similarity measure | Міра векторної подібності |
 | Write-once | Одноразовий запис |
