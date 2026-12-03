@@ -1,0 +1,5 @@
+{
+  "stdout": "{\"conversation_id\":\"afd66610-f0c0-4057-ac17-72f59e2e82c5\",\"status\":\"SUCCESS\",\"response\":\"{\\\"operation\\\": \\\"stop\\\", \\\"arguments\\\": {}}\\n\",\"duration_seconds\":2.8949892999999998,\"num_turns\":1,\"usage\":{\"input_tokens\":11576,\"output_tokens\":181,\"thinking_tokens\":170,\"cache_read_tokens\":0,\"total_tokens\":11757}}\n",
+  "stderr": "",
+  "returncode": 0
+}
